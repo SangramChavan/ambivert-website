@@ -2,6 +2,11 @@
 
 > Ambivert Technologies Private Limited is an electronics company in Pune, India. It offers PCB prototyping, component sourcing and assembly services for hardware startups, and makes the Autoemx PLC.
 
+## Key pages
+- [Autoemx PLC](https://ambiverttech.com/autoemx-plc/): specifications, price, comparison and common questions.
+- [PCB prototyping and assembly in Pune](https://ambiverttech.com/pcb-prototyping-assembly-pune/): process, files needed, capabilities and turnaround.
+- [CabinCharge](https://ambiverttech.com/cabincharge/): 25W wireless charging concept.
+
 ## Services
 - PCB prototyping: schematic and PCB layout, feasibility studies, proof-of-concept builds, rapid prototyping in-house.
 - Component sourcing: components supplier LCSC, inventory planning, vendor management.
@@ -14,7 +19,7 @@
 - CabinCharge (concept, https://ambiverttech.com/cabincharge/): 25W USB-C PD wireless charging module for heavy-equipment cabins, with an interactive 3D teardown.
 
 ## Brands
-- CktHub (https://ckthub.com): standalone hardware that replaces subscription software.
+- CktHub (https://ckthub.com): PCB design, PCB assembly and electronics manufacturing in Pune, plus ESP32 boards and components.
 - Ntagz (https://ntagz.com): NFC and RFID hardware for businesses.
 - Tapinhere (https://tapinhere.com): digital profiles shared by NFC tap or QR code.
 - EtherX: PROFINET connectors and other industrial connectors.

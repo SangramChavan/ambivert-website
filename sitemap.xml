@@ -2,10 +2,18 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://ambiverttech.com/</loc>
-    <lastmod>2026-10-25</lastmod>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://ambiverttech.com/autoemx-plc/</loc>
+    <lastmod>2026-12-24</lastmod>
+  </url>
+  <url>
+    <loc>https://ambiverttech.com/pcb-prototyping-assembly-pune/</loc>
+    <lastmod>2026-12-24</lastmod>
   </url>
   <url>
     <loc>https://ambiverttech.com/cabincharge/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-24</lastmod>
   </url>
 </urlset>
